@@ -1,0 +1,6 @@
+[
+  { "file": "1-cover.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-deal.jpg", "path": "#/deal/airpods-pro-3-amazon", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-tvs-filter.jpg", "path": "#/?category=TVs", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "4-phone.jpg", "path": "#/", "viewport": { "width": 390, "height": 844 } }
+]
